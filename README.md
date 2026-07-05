@@ -175,3 +175,5 @@ Built as a learning project for:
 Machine Learning pipelines
 MLflow tracking
 MLOps fundamentals
+
+Completely made by ```EN-BAAK```
